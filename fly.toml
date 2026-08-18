@@ -1,0 +1,12 @@
+app = "zeroclaw-monzyst"
+
+[build]
+  image = ""
+
+[env]
+  PORT = "3000"
+
+[[services]]
+  internal_port = 3000
+  protocol = "tcp"
+  processes = ["app"]

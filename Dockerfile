@@ -29,6 +29,6 @@ RUN apt-get update && apt-get install -y \
 # Copy the compiled binary from the builder stage
 COPY --from=builder /usr/src/zeroclaw/target/release/zeroclaw /usr/local/bin/zeroclaw
 
-EXPOSE 3000
+EXPOSE 8080
 
 CMD ["zeroclaw", "gateway"]
